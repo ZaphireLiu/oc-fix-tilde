@@ -1,6 +1,8 @@
 # oc-fix-tilde
 
-OpenCode V2 的 TUI 插件。渲染 Markdown 时，`1~3 小时，2~4 人` 和 `~name~` 会保留单波浪线；`~~旧内容~~` 仍显示删除线。
+A Plugin designed to solve issue that text between 2 single tilde (such as `from ~10% to ~20%`) would be rendered as strikethrough. While this is allowed by GFM it's still quite annoying. `~~del me~~` would still be rendered as strikethrough correctly.
+
+为了解决OpenCode V2 TUI 渲染多个单波浪线会变删除线样式而做的插件。渲染 Markdown 时，`1~3 小时，2~4 人` 和 `~name~` 会保留单波浪线；`~~旧内容~~` 仍显示删除线。
 
 ## 本地加载
 
