@@ -1,0 +1,27 @@
+{
+  "name": "oc-fix-tilde",
+  "version": "0.1.0",
+  "description": "Keep single tildes literal in rendered OpenCode TUI Markdown.",
+  "type": "module",
+  "exports": {
+    "./tui": "./src/tui.ts"
+  },
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "test:render": "bun run test/render.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": "^2.6.3",
+    "@opentui/core": "^0.9.18",
+    "@opentui/solid": "^0.9.18"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.6.3",
+    "@opentui/core": "0.9.18",
+    "@opentui/solid": "0.9.18",
+    "@types/node": "^24.0.0",
+    "typescript": "~5.9.3"
+  }
+}
