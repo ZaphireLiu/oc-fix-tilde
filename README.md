@@ -4,15 +4,15 @@ OpenCode V2 的 TUI 插件。渲染 Markdown 时，`1~3 小时，2~4 人` 和 `~
 
 ## 本地加载
 
-把项目目录的绝对路径追加到 `~/.config/opencode/cli.json` 的 `plugins` 数组中。使用 `XDG_CONFIG_HOME` 时配置文件位于 `$XDG_CONFIG_HOME/opencode/cli.json`。保留已有设置和插件，将下例中的路径换成本机路径。
+把项目目录追加到 `~/.config/opencode/opencode.jsonc` 的 `plugins` 数组中。使用 `XDG_CONFIG_HOME` 时配置文件位于 `$XDG_CONFIG_HOME/opencode/opencode.jsonc`。保留已有设置和插件，将下例中的路径换成本机路径。
 
 ```json
 {
-  "plugins": ["/path/to/oc-fix-tilde"]
+  "plugins": ["file:///path/to/oc-fix-tilde"]
 }
 ```
 
-OpenCode 从 `package.json` 的 `./tui` 入口加载 TypeScript，并提供运行时依赖。无需编译或配置服务端插件。移除该路径即可停用。若当前界面仍保留旧组件，重新打开会话即可。
+OpenCode 从 `package.json` 的 `.` 和 `./tui` 入口加载 TypeScript，并提供运行时依赖。`.` 入口是空的服务端插件，不执行任何逻辑；没有它，宿主会跳过整个插件条目。无需编译。移除该路径即可停用。若当前界面仍保留旧组件，重新打开会话即可。
 
 ## 显示范围
 

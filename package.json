@@ -4,9 +4,10 @@
   "description": "Keep single tildes literal in rendered OpenCode TUI Markdown.",
   "type": "module",
   "exports": {
+    ".": "./index.ts",
     "./tui": "./src/tui.ts"
   },
-  "files": ["src"],
+  "files": ["index.ts", "src"],
   "scripts": {
     "test": "node --test test/*.test.ts",
     "test:render": "bun run test/render.ts",

@@ -4,7 +4,7 @@ import { extend, getComponentCatalogue } from "@opentui/solid"
 import { escapeTildes } from "./tilde.ts"
 
 export default Plugin.define({
-  id: "oc-fix-tilde",
+  id: "oc-fix-tilde.tui",
   setup(context) {
     const Base = getComponentCatalogue().markdown
     if (Base !== MarkdownRenderable) {
